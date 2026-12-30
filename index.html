@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="travertine">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorel &amp; Stone — Architectural Interior Design Studio</title>
+  <meta name="description" content="Sorel &amp; Stone is a Seattle architectural interior design studio crafting quiet residences in limewash plaster, honed stone, and rift-cut timber.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&family=Overpass+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ss_theme_v1");
+        if (t === "travertine" || t === "olive-clay" || t === "obsidian") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sorel and Stone Home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">
+          <span class="brand-name">Sorel &amp; Stone</span>
+          <span class="brand-sub">Architectural Interiors · Seattle</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#material-lab">Material Lab</a>
+        <a href="#estimator">Scope Estimator</a>
+        <a href="#consult">Consult</a>
+      </nav>
+
+      <div class="theme-switcher" role="group" aria-label="Studio finish theme">
+        <button type="button" class="theme-btn" data-theme-pick="travertine" aria-pressed="true">
+          <span class="theme-dot dot-travertine" aria-hidden="true"></span>Travertine
+        </button>
+        <button type="button" class="theme-btn" data-theme-pick="olive-clay" aria-pressed="false">
+          <span class="theme-dot dot-olive" aria-hidden="true"></span>Olive Clay
+        </button>
+        <button type="button" class="theme-btn" data-theme-pick="obsidian" aria-pressed="false">
+          <span class="theme-dot dot-obsidian" aria-hidden="true"></span>Obsidian
+        </button>
+      </div>
+
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
+          <a href="#projects"><span>Selected Commissions</span><span class="mono">01</span></a>
+          <a href="#material-lab"><span>Material Palette Lab</span><span class="mono">02</span></a>
+          <a href="#estimator"><span>Scope &amp; Investment Estimator</span><span class="mono">03</span></a>
+          <a href="#consult"><span>Private Consultation</span><span class="mono">04</span></a>
+        </nav>
+        <div class="mobile-theme-row" role="group" aria-label="Mobile finish theme">
+          <button type="button" class="theme-btn" data-theme-pick="travertine" aria-pressed="true">
+            <span class="theme-dot dot-travertine" aria-hidden="true"></span>Travertine
+          </button>
+          <button type="button" class="theme-btn" data-theme-pick="olive-clay" aria-pressed="false">
+            <span class="theme-dot dot-olive" aria-hidden="true"></span>Olive
+          </button>
+          <button type="button" class="theme-btn" data-theme-pick="obsidian" aria-pressed="false">
+            <span class="theme-dot dot-obsidian" aria-hidden="true"></span>Obsidian
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Monograph -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-top-grid">
+          <div class="hero-copy">
+            <div class="eyebrow mono">Architectural Interiors · Est. 2016</div>
+            <h1 class="hero-title">Quiet rooms shaped by <em>stone, light,</em> and restraint.</h1>
+            <p class="hero-lead">
+              Sorel &amp; Stone designs ground-up residential interiors, bespoke millwork, and tactile material palettes across the Pacific Northwest—built for calm daily living rather than passing trends.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#material-lab">Compose Material Palette</a>
+              <a class="btn btn-secondary" href="#estimator">Estimate Project Scope</a>
+            </div>
+          </div>
+
+          <aside class="hero-spec-plate" aria-label="Studio profile specifications">
+            <div class="spec-row">
+              <span class="spec-label mono">Practice</span>
+              <span class="spec-val">Pioneer Square, Seattle</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label mono">Active Roster</span>
+              <span class="spec-val tabular">6 Commissions / Year</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label mono">Completed</span>
+              <span class="spec-val tabular">42 Private Residences</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label mono">Next Intake</span>
+              <span class="spec-val">Q2 &amp; Q3 Booking Open</span>
+            </div>
+          </aside>
+        </div>
+
+        <figure class="hero-figure">
+          <img data-img="hero_living" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1320" height="742" alt="Sunlit minimalist living room with limewash plaster walls, honed travertine hearth, linen sofa, and steel-framed windows facing evergreen trees">
+          <figcaption class="hero-caption mono">
+            <span>Project 01 · Laurelhurst Residence, Seattle</span>
+            <span>3,400 sq ft · Honed Travertine &amp; Rift White Oak</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Selected Commissions -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">01 / Monograph Archive</span>
+            <h2 class="section-title">Selected Residential Commissions</h2>
+          </div>
+          <p class="section-desc">
+            Filter recent architectural renovations by room discipline to inspect spatial proportions, custom millwork, and primary natural finishes.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter commissions by space">
+          <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All Spaces (3)</button>
+          <button type="button" class="filter-chip" data-filter="living" aria-pressed="false">Living &amp; Hearth</button>
+          <button type="button" class="filter-chip" data-filter="kitchen" aria-pressed="false">Kitchen &amp; Stone</button>
+          <button type="button" class="filter-chip" data-filter="suite" aria-pressed="false">Primary Suite</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="living">
+            <img data-img="hero_living" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1320" height="742" alt="Laurelhurst Residence living room with travertine fireplace and steel windows">
+            <div class="project-body">
+              <div class="project-meta mono">
+                <span>Living &amp; Hearth</span>
+                <span class="tabular">3,400 sq ft</span>
+              </div>
+              <h3 class="project-title">Laurelhurst Pavilion</h3>
+              <p class="project-summary">
+                Full interior architecture featuring a 14-foot cantilevered travertine hearth, hand-troweled limewash walls, and custom white oak credenza joinery.
+              </p>
+              <div class="project-materials">
+                <strong>Palette:</strong> Roman Travertine · Warm Limewash · Belgian Linen
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="kitchen">
+            <img data-img="kitchen_stone" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="720" alt="Bespoke kitchen with honed Calacatta Viola marble island and fluted white oak cabinetry">
+            <div class="project-body">
+              <div class="project-meta mono">
+                <span>Kitchen &amp; Stone</span>
+                <span class="tabular">680 sq ft</span>
+              </div>
+              <h3 class="project-title">Madison Park Kitchen</h3>
+              <p class="project-summary">
+                Monolithic mitered Calacatta Viola marble island paired with fluted quarter-sawn oak pantry towers and a sculpted plaster range hood.
+              </p>
+              <div class="project-materials">
+                <strong>Palette:</strong> Calacatta Viola · Fluted White Oak · Unlacquered Brass
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="suite">
+            <img data-img="bedroom_sanctuary" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="720" alt="Primary bedroom suite with warm plaster alcove, walnut platform bed, and travertine plinth">
+            <div class="project-body">
+              <div class="project-meta mono">
+                <span>Primary Suite</span>
+                <span class="tabular">920 sq ft</span>
+              </div>
+              <h3 class="project-title">Bainbridge Sanctuary</h3>
+              <p class="project-summary">
+                Recessed mineral plaster sleeping alcove, custom smoked walnut platform bed, and solid travertine bedside plinths tuned for golden-hour light.
+              </p>
+              <div class="project-materials">
+                <strong>Palette:</strong> Tadelakt Plaster · Smoked Walnut · Honed Travertine
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tool 1: Tactile Material Palette Composer -->
+    <section id="material-lab" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">02 / Interactive Studio Tool</span>
+            <h2 class="section-title">Tactile Material Palette Composer</h2>
+          </div>
+          <p class="section-desc">
+            Pair four architectural finish layers to preview light-reflectance balance (LRV), design direction, and attach your finished board directly to your project scope.
+          </p>
+        </div>
+
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="layer-group">
+              <div class="layer-head">
+                <h3 class="layer-title">1. Wall Envelope</h3>
+                <span class="mono" style="color: var(--fg-muted);">Primary Surface</span>
+              </div>
+              <div class="swatch-grid">
+                <button type="button" class="swatch-btn" data-layer="wall" data-val="limewash" aria-pressed="true">
+                  <span class="swatch-chip" style="background:#E7DFD2;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Warm Limewash</span><span class="swatch-code">PL-01 · LRV 74</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="wall" data-val="tadelakt" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#C9B8A3;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Tadelakt Clay</span><span class="swatch-code">PL-04 · LRV 51</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="wall" data-val="venetian" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#EFECE6;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Alabaster Plaster</span><span class="swatch-code">PL-08 · LRV 82</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="wall" data-val="cedar" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#5E4D40;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Smoked Cedar</span><span class="swatch-code">WD-09 · LRV 18</span></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="layer-group">
+              <div class="layer-head">
+                <h3 class="layer-title">2. Stone &amp; Counter</h3>
+                <span class="mono" style="color: var(--fg-muted);">Hearth &amp; Island</span>
+              </div>
+              <div class="swatch-grid">
+                <button type="button" class="swatch-btn" data-layer="stone" data-val="travertine" aria-pressed="true">
+                  <span class="swatch-chip" style="background:#D6C7B2;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Honed Travertine</span><span class="swatch-code">ST-12 · Roman Vein</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="stone" data-val="calacatta" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#DFD7D1;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Calacatta Viola</span><span class="swatch-code">ST-17 · Burgundy</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="stone" data-val="soapstone" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#444746;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Soapstone Slate</span><span class="swatch-code">ST-22 · Charcoal</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="stone" data-val="terrazzo" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#D9D4C9;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Terrazzo Chiaro</span><span class="swatch-code">ST-25 · Aggregate</span></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="layer-group">
+              <div class="layer-head">
+                <h3 class="layer-title">3. Timber &amp; Millwork</h3>
+                <span class="mono" style="color: var(--fg-muted);">Joinery &amp; Flooring</span>
+              </div>
+              <div class="swatch-grid">
+                <button type="button" class="swatch-btn" data-layer="timber" data-val="whiteoak" aria-pressed="true">
+                  <span class="swatch-chip" style="background:#C2A17B;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Rift White Oak</span><span class="swatch-code">TM-03 · Raw Oil</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="timber" data-val="walnut" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#684B39;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Smoked Walnut</span><span class="swatch-code">TM-06 · Satin Wax</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="timber" data-val="ash" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#D7C9B4;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Bleached Ash</span><span class="swatch-code">TM-11 · Soap Finish</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="timber" data-val="ebonized" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#2D2A27;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Ebonized Oak</span><span class="swatch-code">TM-14 · Matte Carbon</span></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="layer-group">
+              <div class="layer-head">
+                <h3 class="layer-title">4. Metal &amp; Hardware</h3>
+                <span class="mono" style="color: var(--fg-muted);">Fixtures &amp; Pulls</span>
+              </div>
+              <div class="swatch-grid">
+                <button type="button" class="swatch-btn" data-layer="metal" data-val="brass" aria-pressed="true">
+                  <span class="swatch-chip" style="background:#B89352;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Unlacquered Brass</span><span class="swatch-code">MT-01 · Patina</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="metal" data-val="bronze" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#4B3B31;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Oil-Rubbed Bronze</span><span class="swatch-code">MT-04 · Umber</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="metal" data-val="nickel" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#A9A8A3;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Brushed Nickel</span><span class="swatch-code">MT-07 · Pewter</span></span>
+                </button>
+                <button type="button" class="swatch-btn" data-layer="metal" data-val="steel" aria-pressed="false">
+                  <span class="swatch-chip" style="background:#3A3E42;"></span>
+                  <span class="swatch-info"><span class="swatch-name">Burnished Steel</span><span class="swatch-code">MT-10 · Graphite</span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="board-card" aria-live="polite">
+            <span class="mono" style="color: var(--accent); display:block; margin-bottom:12px;">Live Architectural Sample Board</span>
+            <div class="board-visual">
+              <div id="tileWall" class="board-tile board-tile-wall">
+                <span id="tileWallLabel" class="board-tile-label">Wall · Warm Limewash</span>
+              </div>
+              <div id="tileStone" class="board-tile">
+                <span id="tileStoneLabel" class="board-tile-label">Stone · Honed Travertine</span>
+              </div>
+              <div id="tileTimber" class="board-tile">
+                <span id="tileTimberLabel" class="board-tile-label">Rift White Oak / Unlacquered Brass</span>
+              </div>
+            </div>
+
+            <div class="board-metrics">
+              <div class="metric-box">
+                <span class="metric-k mono">Direction Match</span>
+                <span id="paletteDirection" class="metric-v">Warm Organic Minimalism</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-k mono">Weighted Daylight</span>
+                <span id="paletteLrv" class="metric-v tabular">61% LRV</span>
+              </div>
+            </div>
+
+            <p id="paletteNote" class="board-note">
+              Balanced daylight reflectance with tactile mineral depth suited for Pacific Northwest living spaces.
+            </p>
+
+            <button type="button" id="sendPaletteBtn" class="btn btn-primary" style="width:100%;">
+              Apply Palette to Scope Estimator →
+            </button>
+
+            <div class="board-photo-strip">
+              <img data-img="material_flatlay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="960" height="720" alt="Physical stone, oak, walnut, brass, boucle, and plaster material samples arranged on a limestone table">
+              <p>Physical stone, veneer, and textile sample boxes are shipped ahead of every schematic review.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tool 2: Room Scope & Investment Estimator -->
+    <section id="estimator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">03 / Budget &amp; Schedule Planner</span>
+            <h2 class="section-title">Room Scope &amp; Investment Estimator</h2>
+          </div>
+          <p class="section-desc">
+            Model realistic design and renovation ranges, projected end-to-end timelines, and architectural phase durations before scheduling a site walk.
+          </p>
+        </div>
+
+        <div class="estimator-grid">
+          <div class="estimator-panel">
+            <div>
+              <span class="field-group-label">1. Primary Space Scope</span>
+              <div class="option-grid">
+                <button type="button" class="option-btn" data-space="residence" aria-pressed="false">
+                  <span class="option-title">Whole Residence</span>
+                  <span class="option-sub">Cohesive multi-room architecture</span>
+                </button>
+                <button type="button" class="option-btn" data-space="kitchen" aria-pressed="true">
+                  <span class="option-title">Kitchen &amp; Millwork</span>
+                  <span class="option-sub">Stone slabs, cabinetry &amp; appliances</span>
+                </button>
+                <button type="button" class="option-btn" data-space="living" aria-pressed="false">
+                  <span class="option-title">Living &amp; Dining</span>
+                  <span class="option-sub">Hearth, wall finishes &amp; seating</span>
+                </button>
+                <button type="button" class="option-btn" data-space="suite" aria-pressed="false">
+                  <span class="option-title">Primary Suite &amp; Bath</span>
+                  <span class="option-sub">Plaster alcove &amp; wet-room stone</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="field-group-label">2. Approximate Footprint</span>
+              <div class="option-grid">
+                <button type="button" class="option-btn" data-area="450" aria-pressed="false">
+                  <span class="option-title tabular">450 sq ft</span>
+                  <span class="option-sub">Focused single room</span>
+                </button>
+                <button type="button" class="option-btn" data-area="950" aria-pressed="true">
+                  <span class="option-title tabular">950 sq ft</span>
+                  <span class="option-sub">Kitchen + dining or suite</span>
+                </button>
+                <button type="button" class="option-btn" data-area="1800" aria-pressed="false">
+                  <span class="option-title tabular">1,800 sq ft</span>
+                  <span class="option-sub">Main-level architectural remodel</span>
+                </button>
+                <button type="button" class="option-btn" data-area="3200" aria-pressed="false">
+                  <span class="option-title tabular">3,200 sq ft</span>
+                  <span class="option-sub">Full-residence commission</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="field-group-label">3. Architectural Depth</span>
+              <div class="option-grid">
+                <button type="button" class="option-btn" data-tier="styling" aria-pressed="false">
+                  <span class="option-title">Furnishing &amp; Styling</span>
+                  <span class="option-sub">Furniture, textiles, rugs &amp; lighting</span>
+                </button>
+                <button type="button" class="option-btn" data-tier="architecture" aria-pressed="true">
+                  <span class="option-title">Interior Architecture</span>
+                  <span class="option-sub">Finishes, stone, millwork &amp; fixtures</span>
+                </button>
+                <button type="button" class="option-btn" data-tier="fullgut" aria-pressed="false">
+                  <span class="option-title">Full Gut &amp; Millwork</span>
+                  <span class="option-sub">Structural layout, custom joinery &amp; CA</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="field-group-label">4. Optional Studio Deliverables</span>
+              <div class="addon-list">
+                <button type="button" class="addon-btn" data-addon="lighting" aria-pressed="true">
+                  <span>Custom Architectural Lighting Plan</span>
+                  <span class="addon-price tabular">+$6,500</span>
+                </button>
+                <button type="button" class="addon-btn" data-addon="millwork" aria-pressed="false">
+                  <span>Bespoke Millwork Shop Drawings</span>
+                  <span class="addon-price tabular">+$9,000</span>
+                </button>
+                <button type="button" class="addon-btn" data-addon="curation" aria-pressed="false">
+                  <span>Art, Rugs &amp; Object Curation</span>
+                  <span class="addon-price tabular">+$5,500</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="estimate-output" aria-live="polite">
+            <span class="mono" style="color: var(--accent);">Estimated Project Investment</span>
+            <div id="estimateRange" class="estimate-figure tabular">$167,000 – $231,000</div>
+            <p id="estimateSub" class="estimate-sub">Kitchen &amp; Millwork · 950 sq ft · Interior Architecture · Approx. 16 weeks</p>
+
+            <div id="carriedPaletteText" class="palette-carried-note">
+              Selected Material Board: Warm Limewash + Honed Travertine + Rift White Oak + Unlacquered Brass
+            </div>
+
+            <ul class="phase-list">
+              <li><span>Phase 01 · Schematic Concept &amp; Material Box</span><span id="phase1Weeks" class="phase-weeks tabular">3 wks</span></li>
+              <li><span>Phase 02 · Design Development &amp; Elevations</span><span id="phase2Weeks" class="phase-weeks tabular">5 wks</span></li>
+              <li><span>Phase 03 · Stone, Millwork &amp; Trade Procurement</span><span id="phase3Weeks" class="phase-weeks tabular">4 wks</span></li>
+              <li><span>Phase 04 · Site Observation &amp; White-Glove Install</span><span id="phase4Weeks" class="phase-weeks tabular">4 wks</span></li>
+            </ul>
+
+            <button type="button" id="carryScopeBtn" class="btn btn-primary" style="width:100%;">
+              Carry Scope into Consultation →
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Consultation -->
+    <section id="consult" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">04 / Private Commission Intake</span>
+            <h2 class="section-title">Request a Studio Consultation</h2>
+          </div>
+          <p class="section-desc">
+            Every commission begins with a 45-minute architectural walk-through in Seattle or via blueprint review. Your Material Lab board and Scope Estimate attach automatically below.
+          </p>
+        </div>
+
+        <div class="consult-grid">
+          <div class="consult-info-card">
+            <h3>Pioneer Square Atelier</h3>
+            <p>
+              Visits to our material library are by appointment Monday through Friday. We collaborate closely with residential architects and custom builders across Washington and Oregon.
+            </p>
+            <ul class="studio-facts">
+              <li>
+                <span class="mono" style="color: var(--fg-muted);">Address</span>
+                <span>214 Pioneer Square, Suite 300, Seattle, WA 98104</span>
+              </li>
+              <li>
+                <span class="mono" style="color: var(--fg-muted);">Direct Desk</span>
+                <span>studio@sorelandstone.example</span>
+              </li>
+              <li>
+                <span class="mono" style="color: var(--fg-muted);">Telephone</span>
+                <span class="tabular">(206) 555-0194</span>
+              </li>
+              <li>
+                <span class="mono" style="color: var(--fg-muted);">Response Time</span>
+                <span>Within 2 business days with preliminary calendar slots</span>
+              </li>
+            </ul>
+          </div>
+
+          <form id="consultForm" class="form-card" novalidate>
+            <div id="briefSummaryBanner" class="brief-summary-banner">
+              <strong>Attached Studio Brief:</strong> Loading current scope...
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="clientName">Full Name *</label>
+                <input id="clientName" name="clientName" type="text" autocomplete="name" placeholder="Claire Henderson" required>
+              </div>
+              <div class="form-field">
+                <label for="clientEmail">Email Address *</label>
+                <input id="clientEmail" name="clientEmail" type="email" autocomplete="email" placeholder="claire@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="clientCity">Project City / Neighborhood *</label>
+                <input id="clientCity" name="clientCity" type="text" placeholder="Madison Park, Seattle" required>
+              </div>
+              <div class="form-field">
+                <label for="clientQuarter">Target Start Window</label>
+                <select id="clientQuarter" name="clientQuarter">
+                  <option value="Q2 2026">Q2 2026</option>
+                  <option value="Q3 2026">Q3 2026</option>
+                  <option value="Q4 2026">Q4 2026</option>
+                  <option value="Early 2027">Early 2027</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="consultNotes">Architectural Notes &amp; Floorplan Context</label>
+              <textarea id="consultNotes" name="consultNotes" placeholder="Share current home era, architect involvement, or specific rooms you would like to reimagine..."></textarea>
+            </div>
+
+            <div id="formError" class="form-error" role="alert" hidden></div>
+            <div id="formSuccess" class="form-success" role="status" hidden></div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Submit Commission Dossier
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Sorel &amp; Stone Interior Architecture LLC. All rights reserved.</span>
+      <span class="mono">Seattle · Bainbridge · Portland</span>
+    </div>
+  </footer>
+
+  <script src="assets/images_data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
